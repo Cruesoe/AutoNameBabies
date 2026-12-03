@@ -1,4 +1,4 @@
-# Checks run by Deploy-Mod before deploying: translation keys match the source, no loops over shared PawnsFinder lists, no tiny fonts, both game versions, preview size.
+# Checks that translation keys match the source, no loop runs over a shared PawnsFinder list, no tiny fonts are used, both game versions are built, and the preview size.
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
 $failures = New-Object System.Collections.Generic.List[string]
