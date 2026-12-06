@@ -9,3 +9,7 @@ Automatically names babies when they are born, removing the naming prompt while 
 - Surnames can follow Ideology marriage-name rules.
 - Supports temporary and incomplete ideologies, including the VFE Tribals Wild Men start.
 - Babies still named "Baby" in existing saves are named when the save loads.
+
+## Discord
+
+Questions, bug reports and suggestions are welcome on [Discord](https://discord.gg/3Sfwq5C7np).
