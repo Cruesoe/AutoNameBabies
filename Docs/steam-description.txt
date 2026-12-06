@@ -19,3 +19,6 @@ In RimWorld it's the parents who name a baby, not the player. The birth letter s
 [h2]Compatibility[/h2]
 Requires Biotech. Ideology is optional. Works with incomplete ideologies, including the Vanilla Factions Expanded - Tribals Wild Men start.
 Safe to add to an existing save.
+
+[h2]Discord[/h2]
+Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
